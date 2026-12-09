@@ -1,0 +1,20 @@
+https://ollama.com/download/windows
+
+To install ollama Open Powershell and type
+irm https://ollama.com/install.ps1 | iex
+
+To download or run qwen model type
+
+ollama run qwen3:0.6b
+
+
+To download and run llama
+ollama run llama3.2:1b
+
+To see models are presents in System 
+ollama list
+
+
+Gemma 3 1B
+Download model ollama pull gemma3:1b
+run the model ollama run gemma3:1b
