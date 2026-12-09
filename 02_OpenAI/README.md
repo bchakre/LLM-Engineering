@@ -38,6 +38,8 @@ api_key = os.getenv("OPENAI_API_KEY")
 
 ### Part 01 – Basic LLM Interaction
 
+#### Implementation 01 – Basic OpenAI API Call
+
 **Notebook:** [01_basic_openai_call.ipynb](Part_01_Basic_LLM_Interaction/01_basic_openai_call.ipynb)
 
 **Model:** `gpt-5.4-nano`
@@ -51,3 +53,22 @@ api_key = os.getenv("OPENAI_API_KEY")
 - Send requests to an OpenAI model.
 - Configure reasoning effort.
 - Generate and retrieve model responses.
+
+#### Implementation 02 – Basic OpenAI Chat Completion
+
+**Notebook:** [02_basic_openai_chat_completion.ipynb](Part_01_Basic_LLM_Interaction/02_basic_openai_chat_completion.ipynb)
+
+**Model:** `gpt-5.4-nano`
+
+**Implementation Details:**
+
+- Initialize the OpenAI Python client.
+- Prepare user messages directly inside the API request.
+- Use the Chat Completions API.
+- Generate responses using an OpenAI model.
+- Extract the generated response using the response object.
+
+## 3. Dependencies
+
+- `openai`
+- `python-dotenv`
