@@ -1,66 +1,73 @@
 # LLM Engineering
 
-A hands-on repository documenting my learning and practical experiments in Large Language Models (LLMs), Generative AI and AI Engineering.
+A hands-on repository documenting my journey in **LLM Engineering, Generative AI, and AI Application Development** through practical implementations, coding exercises, and experiments.
+
+The repository focuses on understanding different LLM providers, integrating their models with Python, and developing practical applications using Large Language Models.
 
 ## Repository Structure
 
 ```text
-LLM_SELF/
+LLM-Engineering/
 │
 ├── 01_Ollama/
-│   └── 01_basic_ollama_call.ipynb
+│   ├── README.md
+│   ├── requirements.txt
+│   ├── ollama.txt
+│   └── Part_01_Basic_LLM_Interaction/
+│       └── 01_basic_ollama_call.ipynb
 │
 ├── 02_OpenAI/
 │
 ├── 03_Anthropic/
 │
 ├── README.md
-├── requirements.txt
 └── .gitignore
 ```
 
-## Learning Areas
+## LLM Providers & Implementations
 
 ### 01. Ollama
-- Running LLMs locally using Ollama.
-- Connecting to Ollama through Python.
-- Using the OpenAI-compatible API.
-- Interacting with local LLM models.
-- Experimenting with different models.
+
+Exploring and implementing locally running Large Language Models using Ollama.
+
+- Local LLM setup and configuration.
+- Python integration with Ollama.
+- Working with OpenAI-compatible APIs.
+- Experimenting with locally available models.
+
+**Current Progress:** Basic LLM Interaction – Completed.
+
+[Explore Ollama Implementations](./01_Ollama/README.md)
 
 ### 02. OpenAI
-- OpenAI API integration.
-- Chat Completions.
-- Prompt Engineering.
-- LLM application development.
+
+Practical implementations using OpenAI models and APIs.
+
+**Status:** Planned.
 
 ### 03. Anthropic
-- Claude API integration.
-- Working with Claude models.
-- Prompt Engineering.
-- LLM application development.
+
+Practical implementations using Anthropic Claude models and APIs.
+
+**Status:** Planned.
 
 ## Technologies & Tools
 
-- Python
-- Jupyter Notebook
-- Ollama
-- OpenAI Python SDK
-- Anthropic API
-- Git & GitHub
-- VS Code
+- **Programming:** Python
+- **Development:** VS Code, Jupyter Notebook
+- **LLM Providers:** Ollama, OpenAI, Anthropic
+- **Libraries & Frameworks:** OpenAI Python SDK, Anthropic Python SDK
+- **Version Control:** Git & GitHub
 
-## Learning References
+## Repository Goals
 
-- AI Engineer course by Ed Donner.
-
-## Repository Purpose
-
-The purpose of this repository is to:
-- Practice LLM Engineering concepts through hands-on coding.
-- Understand how to interact with different LLM providers.
+- Develop practical knowledge of LLM Engineering.
+- Understand different LLM providers and their APIs.
 - Experiment with local and cloud-based language models.
-- Document practical implementations and learning progress.
-- Build a foundation for developing real-world AI applications.
+- Practice Python-based LLM integration.
+- Maintain organized code, notebooks, and implementation notes.
+- Progress towards building real-world Generative AI applications.
 
-This repository will be continuously updated as I progress in my AI Engineering learning journey.
+## Progress
+
+This repository is continuously evolving. New implementations, experiments, and technical concepts will be added as I progress in my AI Engineering journey.
