@@ -1,0 +1,12 @@
+
+# Anthropic SDK
+anthropic
+
+# OpenAI SDK (used for Anthropic compatibility API)
+openai
+
+# Environment variable management
+python-dotenv
+
+# Display Markdown responses in Jupyter
+ipython
